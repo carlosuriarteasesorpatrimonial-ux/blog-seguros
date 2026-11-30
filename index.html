@@ -316,7 +316,7 @@
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        // Database of articles (Quick Reads < 5 min)
+       // Base de datos de cápsulas (< 3 min de lectura)
         const articles = [
             {
                 id: 1,
@@ -385,6 +385,125 @@
                 target: 'Conductores en ciudades de alto tráfico o que viajan frecuentemente por carretera.',
                 example: 'En un accidente grave donde desafortunadamente fallece un tercero, la ley de tránsito impone indemnizaciones de hasta $4 Millones de pesos. La cobertura estándar de auto no alcanza si no contrataste la extensión.',
                 body: '<p>Muchos cotizadores en línea ofrecen primas muy baratas eliminando coberturas legales críticas. Siempre verifica los montos de Responsabilidad Civil antes de guiarte solo por el precio final.</p>'
+            },
+            {
+                id: 5,
+                category: 'ppr',
+                categoryLabel: 'Retiro y PPR',
+                title: 'Art. 151 vs Art. 185 del ISR: ¿Cuál te conviene para tu PPR?',
+                snippet: 'Descubre si te conviene deducir impuestos hoy con el Art. 151 o diferir el pago de ISR hasta tu retiro con el Art. 185.',
+                readTime: '⏱️ 3 min de lectura',
+                date: '30 Nov 2026',
+                bullets: [
+                    'Art. 151: Deduces hoy hasta el 10% de tu ingreso y a los 65 años tu dinero sale libre de impuestos.',
+                    'Art. 185: Te permite deducir hasta $152,000 extra al año, pero solo difieres el impuesto para pagarlo al retirar.',
+                    'Puedes combinar ambos artículos en diferentes planes si tu capacidad de ahorro es alta.'
+                ],
+                target: 'Personas en régimen de sueldos o servicios profesionales que buscan maximizar devoluciones del SAT.',
+                example: 'Si ya topaste tu 10% del Art. 151 ($100,000 MXN) y quieres seguir ahorrando con beneficio fiscal, puedes meter $50,000 adicionales bajo el Art. 185 para reducir tu base gravable actual.',
+                body: '<p>El SAT ofrece dos vías distintas para ahorrar en tu retiro. El Artículo 151 busca incentivar el ahorro definitivo: deduces hoy y a los 65 años no pagas ISR (hasta por el límite legal).</p><p>Por otro lado, el Artículo 185 es una estrategia de diferimiento: no pagas el impuesto este año, pero la aseguradora te retendrá el ISR correspondiente el día que retires los fondos.</p>'
+            },
+            {
+                id: 6,
+                category: 'gmm',
+                categoryLabel: 'Gastos Médicos',
+                title: 'Tope de Coaseguro: El candado que evita deudas millonarias en el hospital',
+                snippet: 'El coaseguro es el % que pagas de una cuenta médica, pero sin un tope estipulado, una cirugía de $1 MDP te dejaría en la quiebra.',
+                readTime: '⏱️ 2 min de lectura',
+                date: '29 Nov 2026',
+                bullets: [
+                    'El coaseguro suele ser del 10% de la cuenta hospitalaria restante tras restar el deducible.',
+                    'El tope de coaseguro (ej. $50,000 MXN) es la máxima cantidad que saldrá de tu bolsa sin importar lo cara que sea la cuenta.',
+                    'Sin tope de coaseguro, una cuenta de $2 MDP te obligaría a pagar $200,000 pesos de tu bolsillo.'
+                ],
+                target: 'Cualquier titular de una póliza de Gastos Médicos Mayores individual o colectiva.',
+                example: 'Una cuenta de hospital suma $800,000 MXN. Restas tu deducible de $30,000 (quedan $770,000). El 10% de coaseguro sería $77,000, pero como tu póliza tiene un tope de $45,000, solo pagas $45,000.',
+                body: '<p>Al revisar tu póliza de Gastos Médicos, no te fijes solo en el deducible. El tope de coaseguro es tu verdadera red de seguridad ante eventos catastróficos.</p><p>Asegúrate siempre de que en la carátula de tu póliza aparezca la cifra exacta del tope de coaseguro en moneda nacional o en UMAS.</p>'
+            },
+            {
+                id: 7,
+                category: 'vida',
+                categoryLabel: 'Vida y Ahorro',
+                title: 'Invalidez Total y Permanente: La cobertura más importante de un Seguro de Vida',
+                snippet: 'La mayoría cree que el seguro de vida solo paga al fallecer, pero proteger tu fuerza laboral en vida es igual o más crucial.',
+                readTime: '⏱️ 3 min de lectura',
+                date: '28 Nov 2026',
+                bullets: [
+                    'Cobra la suma asegurada completa en vida si un accidente o enfermedad te impide volver a trabajar.',
+                    'La indemnización es libre de impuestos y se entrega directamente al titular.',
+                    'Muchas pólizas incluyen la exención de pago de primas: el seguro sigue vigente sin pagar un solo peso más.'
+                ],
+                target: 'Sostenes de familia y profesionistas dependientes de su capacidad física e intelectual para generar ingresos.',
+                example: 'Si un cirujano sufre un accidente de auto que le impide usar las manos, la cobertura de Invalidez Total le entrega los $3 MDP contratados para reorganizar su vida profesional.',
+                body: '<p>Perder la capacidad de generar ingresos en tu etapa más productiva genera un impacto financiero mayor que el fallecimiento prematuro, pues los gastos diarios y médicos continúan.</p><p>Contratar la suma asegurada por invalidez garantiza que tu patrimonio y el de tu familia queden protegidos mientras te enfocas en tu rehabilitación o en nuevas oportunidades.</p>'
+            },
+            {
+                id: 8,
+                category: 'patrimonial',
+                categoryLabel: 'Autos y Daños',
+                title: '¿Choque en crucero? 3 cosas que debes hacer antes de mover tu auto',
+                snippet: 'Aprende los pasos clave al sufrir un percance vial para agilizar la llegada del ajustador y asegurar el dictamen a tu favor.',
+                readTime: '⏱️ 2 min de lectura',
+                date: '27 Nov 2026',
+                bullets: [
+                    'Toma fotos panorámicas de los 4 ángulos, las placas de los autos y el semáforo o señalización antes de moverlos.',
+                    'Reporta de inmediato al número 800 de tu aseguradora especificando tu ubicación exacta vía GPS.',
+                    'No firmes ningún convenio de palabra con el otro conductor sin la presencia y aval de tu ajustador.'
+                ],
+                target: 'Conductores particulares en zonas urbanas de alto tráfico.',
+                example: 'Al chocar en una avenida concurrida, tomas 5 fotos rápidas desde la banqueta mostrando las posiciones y señas de carril antes de moverte al acotamiento para no obstaculizar el tráfico.',
+                body: '<p>En la mayoría de los estados de México, mover los vehículos sin tomar evidencia fotográfica previa puede dificultar el peritaje de deslinde de responsabilidades.</p><p>Mantén siempre la calma, confirma que no haya lesionados y deja que tu ajustador sea quien negocie el pase médico o el taller de reparación.</p>'
+            },
+            {
+                id: 9,
+                category: 'ppr',
+                categoryLabel: 'Retiro y PPR',
+                title: 'El costo de postergar tu retiro: ¿Por qué empezar a los 25 cuesta 70% menos?',
+                snippet: 'Entiende cómo el interés compuesto trabaja a tu favor cuando empiezas a ahorrar joven comparado con arrancar a los 45 años.',
+                readTime: '⏱️ 3 min de lectura',
+                date: '26 Nov 2026',
+                bullets: [
+                    'A los 25 años necesitas aportar mucho menos dinero al mes para alcanzar la misma meta a los 65.',
+                    'El 80% del saldo final a los 65 años proviene de los rendimientos acumulados, no de tu bolsillo.',
+                    'Esperar 10 años duplica la mensualidad requerida para tener la misma pensión.'
+                ],
+                target: 'Jóvenes de 22 a 35 años que acaban de ingresar al mercado laboral o independientes.',
+                example: 'Para acumular $5 MDP a los 65 años: empezando a los 25 pones $2,000/mes ($960k acumulados de tu bolsa). Empezando a los 45 pones $9,500/mes ($2.2 MDP de tu bolsa).',
+                body: '<p>El factor más determinante en el crecimiento de un Plan Personal de Retiro no es la cantidad de dinero que aportas, sino el tiempo que dejas trabajando ese capital.</p><p>Aprovechar las aportaciones desde los primeros años de vida laboral convierte al interés compuesto en tu principal aliado financiero.</p>'
+            },
+            {
+                id: 10,
+                category: 'gmm',
+                categoryLabel: 'Gastos Médicos',
+                title: 'Periodos de Espera en Gastos Médicos: Lo que nadie te explica al contratar',
+                snippet: 'Existen padecimientos que la aseguradora no cubre inmediatamente desde el día 1. Conoce los plazos legales para evitar sorpresas.',
+                readTime: '⏱️ 3 min de lectura',
+                date: '25 Nov 2026',
+                bullets: [
+                    'Accidentes e infecciones agudas entran con cobertura inmediata a partir del primer segundo.',
+                    'La maternidad requiere generalmente 10 meses de antigüedad ininterrumpida antes del nacimiento.',
+                    'Enfermedades como hernias, columna, cálculos o vesícula piden entre 12 y 24 meses de antigüedad.'
+                ],
+                target: 'Personas planeando formar una familia o que buscan operarse de padecimientos no urgentes.',
+                example: 'Si contratas tu póliza en enero y tu bebé nace en agosto (8 meses de antigüedad), los gastos del parto no estarán cubiertos por no cumplir los 10 meses de periodo de espera.',
+                body: '<p>Los periodos de espera existen para garantizar la viabilidad del fondo mutual de la aseguradora y evitar contrataciones con padecimientos preexistentes no declarados.</p><p>La mejor estrategia es contratar tu póliza estando 100% sano para acumular antigüedad ininterrumpida ante cualquier complicación futura.</p>'
+            },
+            {
+                id: 11,
+                category: 'vida',
+                categoryLabel: 'Vida y Ahorro',
+                title: 'Seguro Educativo (Segubeca): Garantiza la universidad de tus hijos desde hoy',
+                snippet: 'Asegura la formación profesional de tus hijos con un plan garantizado que paga la universidad aunque tú no estés.',
+                readTime: '⏱️ 3 min de lectura',
+                date: '24 Nov 2026',
+                bullets: [
+                    'Ahorras durante 10, 15 o 18 años hasta que tu hijo cumpla 18 años.',
+                    'Al llegar a la edad universitaria, recibe el fondo acumulado en una exhibición o en mensualidades.',
+                    'Si falleces o te invalides antes, la aseguradora exenta los pagos restantes y entrega la suma contratada a los 18 años.'
+                ],
+                target: 'Padres con hijos de 0 a 8 años preocupados por los costos futuros de universidades privadas.',
+                example: 'Contratas una Segubeca de $1 MDP para tu hijo recién nacido. Si falleces a sus 5 años, tu familia recibe $1 MDP inmediato para manutención y, al cumplir 18, el hijo recibe otro $1 MDP garantizado para su carrera.',
+                body: '<p>La inflación educativa en México suele crecer por encima de la inflación general. Planificar la universidad con anticipación evita endeudamientos de última hora.</p><p>Un plan dotal educativo combina la disciplina de ahorro garantizado con la protección patrimonial indispensable para cualquier familia.</p>'
             }
         ];
 
