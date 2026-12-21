@@ -112,8 +112,8 @@
 
             <!-- Newsletter Box -->
             <div class="bg-white/10 p-2 sm:p-2.5 rounded-2xl max-w-lg mx-auto backdrop-blur-md border border-white/15 shadow-2xl">
-                <form id="hero-subscribe-form" name="newsletter" method="POST" data-netlify="true" class="flex flex-col sm:flex-row gap-2">
-                  <input type="hidden" name="form-name" value="newsletter" />
+                <form id="hero-subscribe-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="flex flex-col sm:flex-row gap-2">
+                  <input type="hidden" name="form-name" value="newsletter" /><p class="hidden"><label>No llenar: <input name="bot-field" /></label></p>
                   <input type="email" name="email" required placeholder="Tu correo electrónico..." class="w-full px-4 py-3 rounded-xl bg-white/10 text-white placeholder-slate-400 border border-white/20 focus:outline-none focus:border-emerald-400">
                   <button type="submit" class="w-full sm:w-auto whitespace-nowrap bg-emerald-500 hover:bg-emerald-600 text-slate-900 font-bold px-6 py-3 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2">
                     <span>Recibir cápsulas</span>
@@ -121,8 +121,8 @@
                   </button>
                 </form>
             </div>
-            <p class="text-xs text-slate-400 mt-3 flex items-center justify-center space-x-4">
-                <span><i class="fa-solid fa-check text-emerald-400 mr-1"></i> 1 cápsula semanal</span>
+            <p id="newsletter-status" class="text-xs mt-3 text-emerald-300" role="status" aria-live="polite"></p><p class="text-xs text-slate-400 mt-3 flex items-center justify-center space-x-4">
+                <span><i class="fa-solid fa-check text-emerald-400 mr-1"></i> 1 cápsula diaria</span>
                 <span><i class="fa-solid fa-check text-emerald-400 mr-1"></i> Sin Spam</span>
             </p>
         </div>
@@ -133,19 +133,19 @@
 
         <!-- CATEGORIES FILTER TABS -->
         <div class="flex items-center space-x-2 overflow-x-auto pb-4 mb-8 no-scrollbar scroll-smooth">
-            <button onclick="filterCategory('all')" class="category-btn active bg-brand-900 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all shadow-sm">
+            <button onclick="filterCategory('all', event)" class="category-btn active bg-brand-900 text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all shadow-sm">
                 🔥 Todos los temas
             </button>
-            <button onclick="filterCategory('ppr')" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
+            <button onclick="filterCategory('ppr', event)" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
                 📈 Retiro y PPR
             </button>
-            <button onclick="filterCategory('vida')" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
+            <button onclick="filterCategory('vida', event)" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
                 🛡️ Vida y Ahorro
             </button>
-            <button onclick="filterCategory('gmm')" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
+            <button onclick="filterCategory('gmm', event)" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
                 🏥 Gastos Médicos
             </button>
-            <button onclick="filterCategory('patrimonial')" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
+            <button onclick="filterCategory('patrimonial', event)" class="category-btn bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all">
                 🚗 Autos y Daños
             </button>
         </div>
@@ -195,7 +195,7 @@
                             </div>
                         </div>
 
-                        <button onclick="calculatePPR()" class="w-full bg-brand-900 hover:bg-slate-800 text-white font-semibold text-xs py-3 rounded-xl transition-colors shadow">
+                        <button onclick="sendProjectionWhatsApp()" class="w-full bg-brand-900 hover:bg-slate-800 text-white font-semibold text-xs py-3 rounded-xl transition-colors shadow">
                             Recibir proyección completa por WhatsApp
                         </button>
                     </div>
@@ -231,6 +231,11 @@
 
     </main>
 
+    <section id="nosotros" class="max-w-4xl mx-auto px-4 sm:px-6 py-12 text-center">
+        <h2 class="text-2xl font-bold text-brand-900 mb-3">¿Por qué 3 minutos?</h2>
+        <p class="text-slate-600 text-sm leading-relaxed">Porque una buena decisión de seguros empieza con entender lo esencial sin rollos. Cada cápsula explica un concepto en menos de 3 minutos, con ejemplo práctico y siguiente paso claro. Carlos Uriarte, Asesor Patrimonial, trabaja con varias aseguradoras para comparar opciones según tu caso.</p>
+    </section>
+
     <!-- FOOTER -->
     <footer class="bg-white border-t border-slate-200 mt-20 py-12 text-slate-500 text-xs">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
@@ -238,13 +243,13 @@
                 <div class="w-6 h-6 rounded-md bg-brand-900 flex items-center justify-center text-emerald-400 text-xs font-bold">
                     <i class="fa-solid fa-bolt"></i>
                 </div>
-                <span class="font-bold text-slate-700">SegurosEn3Min.com</span>
+                <span class="font-bold text-slate-700">Seguros en 3 Minutos</span>
                 <span>— Educación financiera sin rollos.</span>
             </div>
             <div class="flex space-x-6">
-                <a href="#" class="hover:text-slate-800">Aviso de Privacidad</a>
-                <a href="#" class="hover:text-slate-800">Términos de Servicio</a>
-                <a href="#" class="hover:text-slate-800">Carlos Uriarte Asesor Financiero y Patrimonial</a>
+                <a href="privacidad.html" class="hover:text-slate-800">Aviso de Privacidad</a>
+                <a href="terminos.html" class="hover:text-slate-800">Términos de Servicio</a>
+                <span class="hover:text-slate-800">Carlos Uriarte Asesor Patrimonial</span>
             </div>
         </div>
     </footer>
@@ -507,10 +512,10 @@
             }
         ];
 
-        let savedArticles = [];
+        let savedArticles = JSON.parse(localStorage.getItem('savedArticles') || '[]'); let currentFilter = 'all';
 
         // Render articles to main view
-        function renderArticles(filter = 'all') {
+        function renderArticles(filter = currentFilter) { currentFilter = filter;
             const container = document.getElementById('articles-container');
             container.innerHTML = '';
 
@@ -558,7 +563,7 @@
         }
 
         // Category Filter logic
-        function filterCategory(cat) {
+        function filterCategory(cat, event) {
             document.querySelectorAll('.category-btn').forEach(btn => {
                 btn.classList.remove('bg-brand-900', 'text-white', 'active');
                 btn.classList.add('bg-white', 'text-slate-600');
@@ -608,8 +613,7 @@
             } else {
                 savedArticles.push(id);
             }
-            renderArticles();
-            updateSavedArticlesWidget();
+            localStorage.setItem('savedArticles', JSON.stringify(savedArticles)); renderArticles(currentFilter); updateSavedArticlesWidget();
         }
 
         function updateSavedArticlesWidget() {
@@ -653,6 +657,31 @@
             document.getElementById('res-refund').innerText = `$${estimatedRefund.toLocaleString('es-MX')} MXN/año`;
         }
 
+        function sendProjectionWhatsApp() {
+            calculatePPR();
+            const income = document.getElementById('calc-income').value;
+            const percent = document.getElementById('calc-percent').value;
+            const savings = document.getElementById('res-savings').innerText;
+            const refund = document.getElementById('res-refund').innerText;
+            const message = encodeURIComponent(`Hola Carlos, usé tu Calculadora PPR Express. Ingreso mensual: $${income} MXN, ahorro ${percent}% (${savings} al año), devolución estimada SAT: ${refund}. Quiero mi proyección completa.`);
+            window.open(`https://wa.me/5216631047950?text=${message}`, '_blank');
+        }
+
+        async function loadArticles() {
+            try {
+                const response = await fetch('/articles.json', {cache:'no-cache'});
+                if (!response.ok) throw new Error(response.status);
+                const data = await response.json();
+                const list = Array.isArray(data) ? data : data.articles;
+                if (Array.isArray(list) && list.length) {
+                    const today = new Date().toISOString().slice(0,10);
+                    const published = list.filter(a => !a.date || a.date <= today);
+                    if (published.length) { articles.length = 0; articles.push(...published); }
+                }
+            } catch (e) { console.warn('Usando cápsulas locales', e); }
+            renderArticles(); updateSavedArticlesWidget(); calculatePPR();
+        }
+
         // WhatsApp Direct Contact Trigger
         function openModalWhatsApp(topic) {
             const message = encodeURIComponent(`Hola Carlos, leí sobre "${topic}" en tu blog SegurosEn3Min y me gustaría agendar una asesoría breve de 15 minutos.`);
@@ -661,12 +690,6 @@
             window.open(whatsappUrl, '_blank');
         }
 
-        // Handle Newsletter Form
-        function handleSubscribe(e) {
-            e.preventDefault();
-            alert('¡Gracias por suscribirte! Te hemos enviado la primera cápsula de 3 minutos a tu correo.');
-            document.getElementById('hero-subscribe-form').reset();
-        }
         // Manejo automático de la suscripción a la Newsletter (Sin error 404)
         document.addEventListener('DOMContentLoaded', () => {
           const form = document.getElementById('hero-subscribe-form');
@@ -685,16 +708,16 @@
 
               try {
                 const formData = new FormData(form);
-                await fetch('/', {
+                const response = await fetch('/', {
                   method: 'POST',
                   headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
                   body: new URLSearchParams(formData).toString()
                 });
 
-                alert('¡Gracias por suscribirte! Recibirás la próxima cápsula en tu correo.');
+                if (!response.ok) throw new Error('Netlify Forms ' + response.status); document.getElementById('newsletter-status').textContent = '¡Gracias por suscribirte! Recibirás la próxima cápsula en tu correo.';
                 form.reset();
               } catch (error) {
-                alert('¡Registro recibido con éxito! Te hemos añadido a la lista.');
+                document.getElementById('newsletter-status').textContent = 'No pudimos registrar tu correo. Inténtalo de nuevo o escríbenos por WhatsApp.';
                 form.reset();
               } finally {
                 if (submitBtn) {
@@ -715,10 +738,7 @@
         });
 
         // Initialize Page
-        window.onload = function() {
-            renderArticles();
-            calculatePPR();
-        };
+        window.onload = loadArticles;
     </script>
 </body>
 </html>
