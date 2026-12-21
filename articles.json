@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": 12,
+      "category": "patrimonial",
+      "categoryLabel": "Patrimonial y Empresas",
+      "title": "Persona clave: si tu negocio depende de una sola persona, esto te interesa",
+      "snippet": "En muchas pymes, un socio, director o técnico concentra clientes, proveedores y decisiones. Un seguro de persona clave le da liquidez a la empresa si esa persona falta.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "21 Dic 2026",
+      "bullets": [
+        "La empresa contrata la póliza y es la beneficiaria: el dinero entra al negocio, no a la familia del asegurado (esa protección es aparte, con su seguro de vida personal).",
+        "Sirve para cubrir nómina, rentas y deudas mientras se recluta y capacita a un reemplazo, o se reorganiza la operación.",
+        "La prima puede ser deducible para la persona moral si se cumplen los requisitos del Art. 27, fracción XII de la Ley del ISR y el Art. 51 de su Reglamento; la indemnización, en su caso, es ingreso acumulable. Valídalo con tu contador."
+      ],
+      "target": "Dueños y socios de pymes donde una persona concentra la relación con clientes, el conocimiento técnico o la dirección del negocio.",
+      "example": "Una distribuidora depende de su director comercial, que trae a los 10 clientes principales. Contrata una suma asegurada equivalente a 12 meses de gastos fijos. Si él falta, la empresa recibe ese capital para operar mientras contrata y entrena a su reemplazo, en lugar de cerrar o endeudarse de emergencia.",
+      "body": "<p>La pregunta clave es simple: si mañana falta la persona que vende, produce o dirige, ¿cuántos meses aguanta tu empresa sin ese ingreso? Si la respuesta es 'pocos', hay un riesgo patrimonial que conviene cubrir.</p><p>Para que la prima pueda ser deducible, el plan debe ser temporal a plazo no mayor de 20 años con prima nivelada, el asegurado debe tener relación de trabajo con la empresa (o ser socio industrial) y la empresa debe ser contratante y beneficiaria irrevocable. La contratación, coberturas y exclusiones dependen de cada aseguradora y de las condiciones de la póliza.</p>"
+    },
+    {
       "id": 1,
       "category": "ppr",
       "categoryLabel": "Retiro y PPR",
