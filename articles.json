@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": 14,
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "title": "Pago directo o reembolso en tu GMM: la diferencia que se siente en urgencias",
+      "snippet": "Dos pólizas de gastos médicos pueden cubrir lo mismo en papel y sentirse muy distintas en el hospital. La clave está en cómo se paga la cuenta: directo a la aseguradora o primero de tu bolsa.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "24 Dic 2026",
+      "bullets": [
+        "Con pago directo, en un hospital de la red y con autorización previa, la aseguradora paga al hospital y tú cubres solo deducible, coaseguro y gastos no cubiertos, según tu póliza.",
+        "Con reembolso, tú pagas la cuenta completa primero y después presentas facturas y documentos para que la aseguradora te devuelva lo que corresponda, conforme a condiciones, tabuladores y exclusiones.",
+        "Antes de viajar, revisa en tu póliza: red de hospitales, nivel hospitalario contratado, cómo pedir autorización y qué documentos te pedirían si atiendes fuera de red."
+      ],
+      "target": "Personas con GMM individual o familiar que viajan en diciembre o que nunca han revisado si su hospital de confianza está en red.",
+      "example": "Llegas a urgencias en otra ciudad y el hospital no está en tu red. Aunque el padecimiento pudiera estar cubierto, es posible que debas pagar tú y tramitar reembolso después. Si hubieras revisado la red antes del viaje, podrías haber elegido un hospital con pago directo y evitar desembolsar toda la cuenta en el momento.",
+      "body": "<p>El error común es comparar pólizas solo por deducible y prima. En una emergencia también importa la liquidez: no es lo mismo salir del hospital pagando tu participación, que tener que reunir primero el total de la cuenta y esperar el reembolso.</p><p>Guarda en tu teléfono el número de atención de tu aseguradora, tu número de póliza y la lista de hospitales en red de las ciudades a las que viajas. Coberturas, autorizaciones, tabuladores y exclusiones dependen de cada aseguradora y de las condiciones contratadas; confirma tu caso con tu agente antes de necesitarlo.</p>"
+    },
+    {
       "id": 12,
       "category": "patrimonial",
       "categoryLabel": "Patrimonial y Empresas",
