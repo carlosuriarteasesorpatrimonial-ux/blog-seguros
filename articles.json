@@ -237,6 +237,23 @@
       "target": "Personas con seguro de vida que se casaron, se divorciaron, tuvieron hijos o cambiaron de dependientes económicos desde que contrataron.",
       "example": "Contrataste a los 28 años poniendo a tu mamá como única beneficiaria. Hoy tienes pareja y una hija de 3 años, pero la póliza sigue igual. Actualizarla podría dejar, por ejemplo, 70% para tu pareja y 30% para tu hija, en lugar de que todo quede designado a una sola persona.",
       "body": "<p>El cambio no se hace con un mensaje informal: normalmente hay que solicitarlo a la aseguradora por los canales y formatos que ella indique, y guardar la constancia de que quedó registrado. Si tu beneficiario es menor de edad, pregunta cómo se entregaría el dinero y qué opciones permite tu póliza.</p><p>Cierre de año es buen momento para pedir a tu agente la carátula o el resumen de tu póliza y confirmar tres cosas: quiénes están designados, en qué porcentaje y si hay beneficiarios contingentes. Las reglas exactas dependen de cada aseguradora y de las condiciones contratadas.</p>"
+    },
+    {
+      "id": 15,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "Suma asegurada en UDI o en pesos: la diferencia que se nota a 10 años",
+      "snippet": "Contratar hoy $2 millones suena a mucho. La pregunta es cuánto comprará ese monto cuando tu familia lo necesite. Por eso muchas pólizas de vida se contratan en UDI: para que la suma se actualice con la inflación, según las condiciones de la póliza.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "25 Dic 2026",
+      "bullets": [
+        "En pesos fijos, la suma asegurada queda igual todo el plazo: si hay inflación, con los años alcanza para menos gastos de tu familia.",
+        "En UDI, la suma se expresa en Unidades de Inversión y su equivalente en pesos se actualiza conforme al valor de la UDI, que se ajusta con la inflación. La prima también puede actualizarse en pesos, según el plan contratado.",
+        "Antes de firmar, pide que te muestren tres cosas: suma asegurada inicial, cómo se actualiza cada año y cuánto sería la prima estimada en los siguientes años, no solo la del primer año."
+      ],
+      "target": "Personas que van a contratar o renovar un seguro de vida a 10, 15 o 20 años y quieren que la protección no pierda valor con el tiempo.",
+      "example": "Imagina una suma de $2,000,000 en pesos fijos a 20 años. Si en ese tiempo los precios suben, ese monto comprará menos que hoy. En cambio, una suma equivalente contratada en UDI buscaría mantener su poder de compra, porque su equivalente en pesos se iría actualizando. No es un rendimiento garantizado: es un mecanismo de actualización ligado a la inflación, y su funcionamiento exacto depende de cada aseguradora y de las condiciones de la póliza.",
+      "body": "<p>El error común es comparar pólizas solo por la prima del primer año. Una prima un poco menor hoy puede salir cara si la suma asegurada se queda congelada y, cuando se necesite, ya no cubre ni la mitad de los gastos que querías proteger: hipoteca, colegiaturas o años de manutención.</p><p>Al cotizar, pregunta en qué moneda está la suma, si la prima se actualiza y bajo qué reglas, y pide la tabla de valores del plan. Así comparas protección real a largo plazo, no solo precio inicial. Coberturas, actualización, valores garantizados y exclusiones dependen de cada aseguradora y de las condiciones contratadas; confirma tu caso con tu agente antes de contratar.</p>"
     }
   ]
 }
