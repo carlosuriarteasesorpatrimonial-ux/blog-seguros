@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "body": "<p>El error más común es contratar o revisar el seguro ya con el embarazo en curso y descubrir ahí el periodo de espera. Antes de decidir, pide a tu agente que te muestre por escrito tres datos de tu póliza o de la cotización: el periodo de espera de maternidad, el monto específico para parto y cesárea, y el plazo para dar de alta al recién nacido.</p><p>También confirma qué pasa con complicaciones del embarazo, porque su tratamiento en la póliza puede ser distinto al de la maternidad programada. Coberturas, montos, periodos de espera y exclusiones dependen de cada aseguradora y de las condiciones contratadas; ningún plan cubre todo en todos los casos, así que valida tu situación concreta con tu agente antes de contratar o de planear fechas.</p>",
+      "bullets": [
+        "Periodo de espera: en muchos planes de GMM, la maternidad requiere una antigüedad mínima e ininterrumpida en la póliza antes del nacimiento. El plazo exacto depende de cada aseguradora y de las condiciones contratadas.",
+        "Monto de maternidad: en varios planes no es la suma asegurada total, sino un monto específico para parto o cesárea. Pregunta cuánto es, si aplica deducible o coaseguro y en qué hospitales de la red funciona.",
+        "Recién nacido: pregunta en qué plazo y con qué requisitos se puede dar de alta al bebé en la póliza, porque ese trámite también suele tener una ventana de tiempo definida en las condiciones."
+      ],
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "date": "26 Dic 2026",
+      "example": "Imagina que contratas tu GMM en enero pensando en buscar bebé a mitad de año. Si tu plan pide, por ejemplo, 10 meses de antigüedad antes del nacimiento y el bebé nace antes de cumplir ese plazo, los gastos de maternidad podrían no entrar en ese beneficio, aunque la póliza esté vigente y pagada. Por eso la cuenta se hace hacia atrás: primero se revisa el periodo de espera y después se planean los tiempos.",
+      "id": 16,
+      "readTime": "⏱️ 2 min de lectura",
+      "snippet": "Si planeas un bebé, el momento de revisar tu seguro de gastos médicos es antes de embarazarte, no después. En muchos planes la cobertura de maternidad tiene un periodo de espera: un tiempo mínimo de antigüedad en la póliza antes de que ese beneficio pueda usarse.",
+      "target": "Parejas y mujeres que planean un embarazo en el próximo año y quieren saber si su GMM actual, o uno nuevo, les alcanzaría a cubrir la maternidad.",
+      "title": "Maternidad en tu GMM: el periodo de espera se cuenta antes del embarazo"
+    },
+    {
       "id": 14,
       "category": "gmm",
       "categoryLabel": "Gastos Médicos",
