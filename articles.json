@@ -1,11 +1,276 @@
-[
-  {
-    "id": 1,
-    "title": "¿Cómo hacer que el SAT te regrese dinero con tu PPR?",
-    "category": "PPR",
-    "readTime": "3 min",
-    "summary": "Descubre cómo aprovechar la deducción del Art. 151 del ISR para optimizar impuestos en tu retiro.",
-    "content": "<p>Ahorrar para tu retiro a través de un Plan Personal de Retiro (PPR) te permite deducir tus aportaciones en la declaración anual. Si tributas como empleado o servicios profesionales, puedes recuperar un porcentaje relevante de lo aportado según tu tasa de ISR.</p><h4>3 Puntos Clave:</h4><ul><li><strong>Deducción directa:</strong> Disminuye la base gravable de tus ingresos anuales.</li><li><strong>Interés compuesto:</strong> Tu capital crece con rendimientos libres de retención durante la etapa de acumulación.</li><li><strong>Retiro optimizado:</strong> Exenciones fiscales al llegar a la edad de retiro (65 años).</li></ul><p>Envía un mensaje por WhatsApp para calcular tu estimación de devolución para este ejercicio fiscal.</p>",
-    "date": "2026-11-27"
-  }
-]
+{
+  "articles": [
+    {
+      "body": "<p>El error más común es contratar o revisar el seguro ya con el embarazo en curso y descubrir ahí el periodo de espera. Antes de decidir, pide a tu agente que te muestre por escrito tres datos de tu póliza o de la cotización: el periodo de espera de maternidad, el monto específico para parto y cesárea, y el plazo para dar de alta al recién nacido.</p><p>También confirma qué pasa con complicaciones del embarazo, porque su tratamiento en la póliza puede ser distinto al de la maternidad programada. Coberturas, montos, periodos de espera y exclusiones dependen de cada aseguradora y de las condiciones contratadas; ningún plan cubre todo en todos los casos, así que valida tu situación concreta con tu agente antes de contratar o de planear fechas.</p>",
+      "bullets": [
+        "Periodo de espera: en muchos planes de GMM, la maternidad requiere una antigüedad mínima e ininterrumpida en la póliza antes del nacimiento. El plazo exacto depende de cada aseguradora y de las condiciones contratadas.",
+        "Monto de maternidad: en varios planes no es la suma asegurada total, sino un monto específico para parto o cesárea. Pregunta cuánto es, si aplica deducible o coaseguro y en qué hospitales de la red funciona.",
+        "Recién nacido: pregunta en qué plazo y con qué requisitos se puede dar de alta al bebé en la póliza, porque ese trámite también suele tener una ventana de tiempo definida en las condiciones."
+      ],
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "date": "26 Dic 2026",
+      "example": "Imagina que contratas tu GMM en enero pensando en buscar bebé a mitad de año. Si tu plan pide, por ejemplo, 10 meses de antigüedad antes del nacimiento y el bebé nace antes de cumplir ese plazo, los gastos de maternidad podrían no entrar en ese beneficio, aunque la póliza esté vigente y pagada. Por eso la cuenta se hace hacia atrás: primero se revisa el periodo de espera y después se planean los tiempos.",
+      "id": 16,
+      "readTime": "⏱️ 2 min de lectura",
+      "snippet": "Si planeas un bebé, el momento de revisar tu seguro de gastos médicos es antes de embarazarte, no después. En muchos planes la cobertura de maternidad tiene un periodo de espera: un tiempo mínimo de antigüedad en la póliza antes de que ese beneficio pueda usarse.",
+      "target": "Parejas y mujeres que planean un embarazo en el próximo año y quieren saber si su GMM actual, o uno nuevo, les alcanzaría a cubrir la maternidad.",
+      "title": "Maternidad en tu GMM: el periodo de espera se cuenta antes del embarazo"
+    },
+    {
+      "id": 14,
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "title": "Pago directo o reembolso en tu GMM: la diferencia que se siente en urgencias",
+      "snippet": "Dos pólizas de gastos médicos pueden cubrir lo mismo en papel y sentirse muy distintas en el hospital. La clave está en cómo se paga la cuenta: directo a la aseguradora o primero de tu bolsa.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "24 Dic 2026",
+      "bullets": [
+        "Con pago directo, en un hospital de la red y con autorización previa, la aseguradora paga al hospital y tú cubres solo deducible, coaseguro y gastos no cubiertos, según tu póliza.",
+        "Con reembolso, tú pagas la cuenta completa primero y después presentas facturas y documentos para que la aseguradora te devuelva lo que corresponda, conforme a condiciones, tabuladores y exclusiones.",
+        "Antes de viajar, revisa en tu póliza: red de hospitales, nivel hospitalario contratado, cómo pedir autorización y qué documentos te pedirían si atiendes fuera de red."
+      ],
+      "target": "Personas con GMM individual o familiar que viajan en diciembre o que nunca han revisado si su hospital de confianza está en red.",
+      "example": "Llegas a urgencias en otra ciudad y el hospital no está en tu red. Aunque el padecimiento pudiera estar cubierto, es posible que debas pagar tú y tramitar reembolso después. Si hubieras revisado la red antes del viaje, podrías haber elegido un hospital con pago directo y evitar desembolsar toda la cuenta en el momento.",
+      "body": "<p>El error común es comparar pólizas solo por deducible y prima. En una emergencia también importa la liquidez: no es lo mismo salir del hospital pagando tu participación, que tener que reunir primero el total de la cuenta y esperar el reembolso.</p><p>Guarda en tu teléfono el número de atención de tu aseguradora, tu número de póliza y la lista de hospitales en red de las ciudades a las que viajas. Coberturas, autorizaciones, tabuladores y exclusiones dependen de cada aseguradora y de las condiciones contratadas; confirma tu caso con tu agente antes de necesitarlo.</p>"
+    },
+    {
+      "id": 12,
+      "category": "patrimonial",
+      "categoryLabel": "Patrimonial y Empresas",
+      "title": "Persona clave: si tu negocio depende de una sola persona, esto te interesa",
+      "snippet": "En muchas pymes, un socio, director o técnico concentra clientes, proveedores y decisiones. Un seguro de persona clave le da liquidez a la empresa si esa persona falta.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "21 Dic 2026",
+      "bullets": [
+        "La empresa contrata la póliza y es la beneficiaria: el dinero entra al negocio, no a la familia del asegurado (esa protección es aparte, con su seguro de vida personal).",
+        "Sirve para cubrir nómina, rentas y deudas mientras se recluta y capacita a un reemplazo, o se reorganiza la operación.",
+        "La prima puede ser deducible para la persona moral si se cumplen los requisitos del Art. 27, fracción XII de la Ley del ISR y el Art. 51 de su Reglamento; la indemnización, en su caso, es ingreso acumulable. Valídalo con tu contador."
+      ],
+      "target": "Dueños y socios de pymes donde una persona concentra la relación con clientes, el conocimiento técnico o la dirección del negocio.",
+      "example": "Una distribuidora depende de su director comercial, que trae a los 10 clientes principales. Contrata una suma asegurada equivalente a 12 meses de gastos fijos. Si él falta, la empresa recibe ese capital para operar mientras contrata y entrena a su reemplazo, en lugar de cerrar o endeudarse de emergencia.",
+      "body": "<p>La pregunta clave es simple: si mañana falta la persona que vende, produce o dirige, ¿cuántos meses aguanta tu empresa sin ese ingreso? Si la respuesta es 'pocos', hay un riesgo patrimonial que conviene cubrir.</p><p>Para que la prima pueda ser deducible, el plan debe ser temporal a plazo no mayor de 20 años con prima nivelada, el asegurado debe tener relación de trabajo con la empresa (o ser socio industrial) y la empresa debe ser contratante y beneficiaria irrevocable. La contratación, coberturas y exclusiones dependen de cada aseguradora y de las condiciones de la póliza.</p>"
+    },
+    {
+      "id": 1,
+      "category": "ppr",
+      "categoryLabel": "Retiro y PPR",
+      "title": "¿Cómo hacer que el SAT te regrese dinero en tu Declaración Anual?",
+      "snippet": "El Plan Personal de Retiro (PPR) no solo asegura tu futuro: te permite deducir hasta el 10% de tus ingresos anuales bajo el Art. 151 del ISR.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "Hace 2 días",
+      "bullets": [
+        "Puedes deducir hasta el 10% de tu ingreso anual bruto (con tope de 5 UMAS anuales).",
+        "Al presentar tu declaración en abril, el SAT te hace devolución en efectivo del impuesto cobrado sobre ese ahorro.",
+        "El dinero crece libre de impuestos hasta tus 65 años."
+      ],
+      "target": "Profesionistas con sueldo superior a $30,000 MXN al mes.",
+      "example": "Si ganas $40,000 mensuales y aportas $4,000 a tu PPR al mes, en tu declaración anual el SAT podría devolverte entre $12,000 y $14,000 pesos en efectivo.",
+      "body": "<p>Muchos profesionistas ven el PPR únicamente como un guardadito para cuando sean viejos. Sin embargo, su principal atractivo a corto plazo es la liquidez inmediata vía saldo a favor del SAT.</p><p>El artículo 151 de la Ley del ISR otorga esta ventaja fiscal para fomentar la cultura del ahorro formal ante el retiro de las nuevas generaciones.</p>"
+    },
+    {
+      "id": 2,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "Seguro de Vida con Ahorro: ¿Vale la pena o es mejor invertir por fuera?",
+      "snippet": "Entiende la diferencia entre un seguro puro de protección y un plan dotal donde recuperas el 100% de tus aportaciones más rendimiento.",
+      "readTime": "⏱️ 3 min de lectura",
+      "date": "Hace 4 días",
+      "bullets": [
+        "Protege la meta financiera de tu familia si llegas a faltar o sufres invalidez.",
+        "Si nada ocurre al finalizar el plazo (ej. 10 años), recibes tu dinero acumulado ajustado a inflación.",
+        "Excelente disciplina de ahorro garantizado libre de tentaciones."
+      ],
+      "target": "Padres de familia con hijos menores de 15 años o personas con dependientes económicos directos.",
+      "example": "Ahorras $3,000 mensuales durante 10 años para la universidad de tu hijo. Durante esos 10 años tienes cobertura por $2 Millones de pesos. Si todo sale bien, a los 10 años cobras tu capital acumulado más ganancias.",
+      "body": "<p>Un seguro de vida con ahorro no busca competir con las acciones del mercado de valores en cuanto a rendimiento bursátil, sino con el riesgo de la falta de tiempo.</p><p>Te garantiza que el dinero para la educación de tus hijos existirá sí o sí: ya sea porque tuviste el tiempo de ahorrarlo o porque la aseguradora pagó la suma garantizada.</p>"
+    },
+    {
+      "id": 3,
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "title": "Deducible y Coaseguro: La fórmula para no pagar de más en una emergencia",
+      "snippet": "Aprende a ajustar el deducible de tu Seguro de Gastos Médicos Mayores para reducir la prima anual hasta un 35%.",
+      "readTime": "⏱️ 3 min de lectura",
+      "date": "Hace 1 semana",
+      "bullets": [
+        "A mayor deducible seleccionado, menor es el costo de tu póliza anual.",
+        "El coaseguro es tu participación porcentual, pero siempre debe tener un \"tope máximo\".",
+        "Aprovecha las alianzas de la aseguradora para eliminar el deducible en caso de accidentes."
+      ],
+      "target": "Cualquier persona que busque contratar Gastos Médicos Mayores por primera vez o renovar su póliza actual.",
+      "example": "Si fijas un deducible de $30,000 pesos en lugar de $10,000, tu póliza de Gastos Médicos puede bajar de $28,000 a solo $18,000 pesos al año.",
+      "body": "<p>El error más común al contratar un Seguro de Gastos Médicos es querer un deducible de $0 pesos. Esto encarece la póliza año con año de manera insostenible.</p><p>La clave para una póliza eficiente es usar un deducible medio-alto respaldado por un fondo de emergencia en débito.</p>"
+    },
+    {
+      "id": 4,
+      "category": "patrimonial",
+      "categoryLabel": "Autos y Daños",
+      "title": "Seguro de Auto: 3 coberturas que debes exigir a tu agente",
+      "snippet": "No te quedes solo con \"Cobertura Amplia\". Revisa que tu póliza incluya estas 3 cláusulas clave contra imprevistos fatales.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "Hace 2 semanas",
+      "bullets": [
+        "Responsabilidad Civil en Exceso por Fallecimiento de Terceros (Mínimo $3 MDP).",
+        "Cero Deducible por Robo Total.",
+        "Auto sustituto por más de 10 días en reparación taller."
+      ],
+      "target": "Conductores en ciudades de alto tráfico o que viajan frecuentemente por carretera.",
+      "example": "En un accidente grave donde desafortunadamente fallece un tercero, la ley de tránsito impone indemnizaciones de hasta $4 Millones de pesos. La cobertura estándar de auto no alcanza si no contrataste la extensión.",
+      "body": "<p>Muchos cotizadores en línea ofrecen primas muy baratas eliminando coberturas legales críticas. Siempre verifica los montos de Responsabilidad Civil antes de guiarte solo por el precio final.</p>"
+    },
+    {
+      "id": 5,
+      "category": "ppr",
+      "categoryLabel": "Retiro y PPR",
+      "title": "Art. 151 vs Art. 185 del ISR: ¿Cuál te conviene para tu PPR?",
+      "snippet": "Descubre si te conviene deducir impuestos hoy con el Art. 151 o diferir el pago de ISR hasta tu retiro con el Art. 185.",
+      "readTime": "⏱️ 3 min de lectura",
+      "date": "30 Nov 2026",
+      "bullets": [
+        "Art. 151: Deduces hoy hasta el 10% de tu ingreso y a los 65 años tu dinero sale libre de impuestos.",
+        "Art. 185: Te permite deducir hasta $152,000 extra al año, pero solo difieres el impuesto para pagarlo al retirar.",
+        "Puedes combinar ambos artículos en diferentes planes si tu capacidad de ahorro es alta."
+      ],
+      "target": "Personas en régimen de sueldos o servicios profesionales que buscan maximizar devoluciones del SAT.",
+      "example": "Si ya topaste tu 10% del Art. 151 ($100,000 MXN) y quieres seguir ahorrando con beneficio fiscal, puedes meter $50,000 adicionales bajo el Art. 185 para reducir tu base gravable actual.",
+      "body": "<p>El SAT ofrece dos vías distintas para ahorrar en tu retiro. El Artículo 151 busca incentivar el ahorro definitivo: deduces hoy y a los 65 años no pagas ISR (hasta por el límite legal).</p><p>Por otro lado, el Artículo 185 es una estrategia de diferimiento: no pagas el impuesto este año, pero la aseguradora te retendrá el ISR correspondiente el día que retires los fondos.</p>"
+    },
+    {
+      "id": 6,
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "title": "Tope de Coaseguro: El candado que evita deudas millonarias en el hospital",
+      "snippet": "El coaseguro es el % que pagas de una cuenta médica, pero sin un tope estipulado, una cirugía de $1 MDP te dejaría en la quiebra.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "29 Nov 2026",
+      "bullets": [
+        "El coaseguro suele ser del 10% de la cuenta hospitalaria restante tras restar el deducible.",
+        "El tope de coaseguro (ej. $50,000 MXN) es la máxima cantidad que saldrá de tu bolsa sin importar lo cara que sea la cuenta.",
+        "Sin tope de coaseguro, una cuenta de $2 MDP te obligaría a pagar $200,000 pesos de tu bolsillo."
+      ],
+      "target": "Cualquier titular de una póliza de Gastos Médicos Mayores individual o colectiva.",
+      "example": "Una cuenta de hospital suma $800,000 MXN. Restas tu deducible de $30,000 (quedan $770,000). El 10% de coaseguro sería $77,000, pero como tu póliza tiene un tope de $45,000, solo pagas $45,000.",
+      "body": "<p>Al revisar tu póliza de Gastos Médicos, no te fijes solo en el deducible. El tope de coaseguro es tu verdadera red de seguridad ante eventos catastróficos.</p><p>Asegúrate siempre de que en la carátula de tu póliza aparezca la cifra exacta del tope de coaseguro en moneda nacional o en UMAS.</p>"
+    },
+    {
+      "id": 7,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "Invalidez Total y Permanente: La cobertura más importante de un Seguro de Vida",
+      "snippet": "La mayoría cree que el seguro de vida solo paga al fallecer, pero proteger tu fuerza laboral en vida es igual o más crucial.",
+      "readTime": "⏱️ 3 min de lectura",
+      "date": "28 Nov 2026",
+      "bullets": [
+        "Cobra la suma asegurada completa en vida si un accidente o enfermedad te impide volver a trabajar.",
+        "La indemnización es libre de impuestos y se entrega directamente al titular.",
+        "Muchas pólizas incluyen la exención de pago de primas: el seguro sigue vigente sin pagar un solo peso más."
+      ],
+      "target": "Sostenes de familia y profesionistas dependientes de su capacidad física e intelectual para generar ingresos.",
+      "example": "Si un cirujano sufre un accidente de auto que le impide usar las manos, la cobertura de Invalidez Total le entrega los $3 MDP contratados para reorganizar su vida profesional.",
+      "body": "<p>Perder la capacidad de generar ingresos en tu etapa más productiva genera un impacto financiero mayor que el fallecimiento prematuro, pues los gastos diarios y médicos continúan.</p><p>Contratar la suma asegurada por invalidez garantiza que tu patrimonio y el de tu familia queden protegidos mientras te enfocas en tu rehabilitación o en nuevas oportunidades.</p>"
+    },
+    {
+      "id": 8,
+      "category": "patrimonial",
+      "categoryLabel": "Autos y Daños",
+      "title": "¿Choque en crucero? 3 cosas que debes hacer antes de mover tu auto",
+      "snippet": "Aprende los pasos clave al sufrir un percance vial para agilizar la llegada del ajustador y asegurar el dictamen a tu favor.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "27 Nov 2026",
+      "bullets": [
+        "Toma fotos panorámicas de los 4 ángulos, las placas de los autos y el semáforo o señalización antes de moverlos.",
+        "Reporta de inmediato al número 800 de tu aseguradora especificando tu ubicación exacta vía GPS.",
+        "No firmes ningún convenio de palabra con el otro conductor sin la presencia y aval de tu ajustador."
+      ],
+      "target": "Conductores particulares en zonas urbanas de alto tráfico.",
+      "example": "Al chocar en una avenida concurrida, tomas 5 fotos rápidas desde la banqueta mostrando las posiciones y señas de carril antes de moverte al acotamiento para no obstaculizar el tráfico.",
+      "body": "<p>En la mayoría de los estados de México, mover los vehículos sin tomar evidencia fotográfica previa puede dificultar el peritaje de deslinde de responsabilidades.</p><p>Mantén siempre la calma, confirma que no haya lesionados y deja que tu ajustador sea quien negocie el pase médico o el taller de reparación.</p>"
+    },
+    {
+      "id": 9,
+      "category": "ppr",
+      "categoryLabel": "Retiro y PPR",
+      "title": "El costo de postergar tu retiro: ¿Por qué empezar a los 25 cuesta 70% menos?",
+      "snippet": "Entiende cómo el interés compuesto trabaja a tu favor cuando empiezas a ahorrar joven comparado con arrancar a los 45 años.",
+      "readTime": "⏱️ 3 min de lectura",
+      "date": "26 Nov 2026",
+      "bullets": [
+        "A los 25 años necesitas aportar mucho menos dinero al mes para alcanzar la misma meta a los 65.",
+        "El 80% del saldo final a los 65 años proviene de los rendimientos acumulados, no de tu bolsillo.",
+        "Esperar 10 años duplica la mensualidad requerida para tener la misma pensión."
+      ],
+      "target": "Jóvenes de 22 a 35 años que acaban de ingresar al mercado laboral o independientes.",
+      "example": "Para acumular $5 MDP a los 65 años: empezando a los 25 pones $2,000/mes ($960k acumulados de tu bolsa). Empezando a los 45 pones $9,500/mes ($2.2 MDP de tu bolsa).",
+      "body": "<p>El factor más determinante en el crecimiento de un Plan Personal de Retiro no es la cantidad de dinero que aportas, sino el tiempo que dejas trabajando ese capital.</p><p>Aprovechar las aportaciones desde los primeros años de vida laboral convierte al interés compuesto en tu principal aliado financiero.</p>"
+    },
+    {
+      "id": 10,
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "title": "Periodos de Espera en Gastos Médicos: Lo que nadie te explica al contratar",
+      "snippet": "Existen padecimientos que la aseguradora no cubre inmediatamente desde el día 1. Conoce los plazos legales para evitar sorpresas.",
+      "readTime": "⏱️ 3 min de lectura",
+      "date": "25 Nov 2026",
+      "bullets": [
+        "Accidentes e infecciones agudas entran con cobertura inmediata a partir del primer segundo.",
+        "La maternidad requiere generalmente 10 meses de antigüedad ininterrumpida antes del nacimiento.",
+        "Enfermedades como hernias, columna, cálculos o vesícula piden entre 12 y 24 meses de antigüedad."
+      ],
+      "target": "Personas planeando formar una familia o que buscan operarse de padecimientos no urgentes.",
+      "example": "Si contratas tu póliza en enero y tu bebé nace en agosto (8 meses de antigüedad), los gastos del parto no estarán cubiertos por no cumplir los 10 meses de periodo de espera.",
+      "body": "<p>Los periodos de espera existen para garantizar la viabilidad del fondo mutual de la aseguradora y evitar contrataciones con padecimientos preexistentes no declarados.</p><p>La mejor estrategia es contratar tu póliza estando 100% sano para acumular antigüedad ininterrumpida ante cualquier complicación futura.</p>"
+    },
+    {
+      "id": 11,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "Seguro Educativo (Segubeca): Garantiza la universidad de tus hijos desde hoy",
+      "snippet": "Asegura la formación profesional de tus hijos con un plan garantizado que paga la universidad aunque tú no estés.",
+      "readTime": "⏱️ 3 min de lectura",
+      "date": "24 Nov 2026",
+      "bullets": [
+        "Ahorras durante 10, 15 o 18 años hasta que tu hijo cumpla 18 años.",
+        "Al llegar a la edad universitaria, recibe el fondo acumulado en una exhibición o en mensualidades.",
+        "Si falleces o te invalides antes, la aseguradora exenta los pagos restantes y entrega la suma contratada a los 18 años."
+      ],
+      "target": "Padres con hijos de 0 a 8 años preocupados por los costos futuros de universidades privadas.",
+      "example": "Contratas una Segubeca de $1 MDP para tu hijo recién nacido. Si falleces a sus 5 años, tu familia recibe $1 MDP inmediato para manutención y, al cumplir 18, el hijo recibe otro $1 MDP garantizado para su carrera.",
+      "body": "<p>La inflación educativa en México suele crecer por encima de la inflación general. Planificar la universidad con anticipación evita endeudamientos de última hora.</p><p>Un plan dotal educativo combina la disciplina de ahorro garantizado con la protección patrimonial indispensable para cualquier familia.</p>"
+    },
+    {
+      "id": 13,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "Beneficiarios de tu seguro de vida: el dato que conviene revisar cada año",
+      "snippet": "Contrataste tu seguro pensando en tu familia de ese momento. Si tu vida cambió y los beneficiarios no, el dinero puede no llegar a quien hoy quieres proteger.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "23 Dic 2026",
+      "bullets": [
+        "Matrimonio, divorcio, un hijo nuevo o el fallecimiento de un beneficiario son motivos para actualizar la designación, no para dejarla como quedó al contratar.",
+        "Revisa que los porcentajes sumen 100% y que los nombres estén completos y bien escritos, igual que en su identificación oficial.",
+        "Pregunta por beneficiarios contingentes o sustitutos: son quienes recibirían la suma asegurada si el beneficiario principal ya no está, según las condiciones de tu póliza."
+      ],
+      "target": "Personas con seguro de vida que se casaron, se divorciaron, tuvieron hijos o cambiaron de dependientes económicos desde que contrataron.",
+      "example": "Contrataste a los 28 años poniendo a tu mamá como única beneficiaria. Hoy tienes pareja y una hija de 3 años, pero la póliza sigue igual. Actualizarla podría dejar, por ejemplo, 70% para tu pareja y 30% para tu hija, en lugar de que todo quede designado a una sola persona.",
+      "body": "<p>El cambio no se hace con un mensaje informal: normalmente hay que solicitarlo a la aseguradora por los canales y formatos que ella indique, y guardar la constancia de que quedó registrado. Si tu beneficiario es menor de edad, pregunta cómo se entregaría el dinero y qué opciones permite tu póliza.</p><p>Cierre de año es buen momento para pedir a tu agente la carátula o el resumen de tu póliza y confirmar tres cosas: quiénes están designados, en qué porcentaje y si hay beneficiarios contingentes. Las reglas exactas dependen de cada aseguradora y de las condiciones contratadas.</p>"
+    },
+    {
+      "id": 15,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "Suma asegurada en UDI o en pesos: la diferencia que se nota a 10 años",
+      "snippet": "Contratar hoy $2 millones suena a mucho. La pregunta es cuánto comprará ese monto cuando tu familia lo necesite. Por eso muchas pólizas de vida se contratan en UDI: para que la suma se actualice con la inflación, según las condiciones de la póliza.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "25 Dic 2026",
+      "bullets": [
+        "En pesos fijos, la suma asegurada queda igual todo el plazo: si hay inflación, con los años alcanza para menos gastos de tu familia.",
+        "En UDI, la suma se expresa en Unidades de Inversión y su equivalente en pesos se actualiza conforme al valor de la UDI, que se ajusta con la inflación. La prima también puede actualizarse en pesos, según el plan contratado.",
+        "Antes de firmar, pide que te muestren tres cosas: suma asegurada inicial, cómo se actualiza cada año y cuánto sería la prima estimada en los siguientes años, no solo la del primer año."
+      ],
+      "target": "Personas que van a contratar o renovar un seguro de vida a 10, 15 o 20 años y quieren que la protección no pierda valor con el tiempo.",
+      "example": "Imagina una suma de $2,000,000 en pesos fijos a 20 años. Si en ese tiempo los precios suben, ese monto comprará menos que hoy. En cambio, una suma equivalente contratada en UDI buscaría mantener su poder de compra, porque su equivalente en pesos se iría actualizando. No es un rendimiento garantizado: es un mecanismo de actualización ligado a la inflación, y su funcionamiento exacto depende de cada aseguradora y de las condiciones de la póliza.",
+      "body": "<p>El error común es comparar pólizas solo por la prima del primer año. Una prima un poco menor hoy puede salir cara si la suma asegurada se queda congelada y, cuando se necesite, ya no cubre ni la mitad de los gastos que querías proteger: hipoteca, colegiaturas o años de manutención.</p><p>Al cotizar, pregunta en qué moneda está la suma, si la prima se actualiza y bajo qué reglas, y pide la tabla de valores del plan. Así comparas protección real a largo plazo, no solo precio inicial. Coberturas, actualización, valores garantizados y exclusiones dependen de cada aseguradora y de las condiciones contratadas; confirma tu caso con tu agente antes de contratar.</p>"
+    }
+  ]
+}

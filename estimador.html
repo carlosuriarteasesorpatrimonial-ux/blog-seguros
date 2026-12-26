@@ -1,0 +1,47 @@
+<!doctype html><html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estimador Vida y Auto | Seguros en 3 Minutos</title><script src="https://cdn.tailwindcss.com"></script></head>
+<body class="bg-slate-50 text-slate-800"><main class="max-w-3xl mx-auto p-4 sm:p-8">
+<a href="index.html" class="text-sm text-emerald-700 font-semibold">← Seguros en 3 Minutos</a>
+<h1 class="text-3xl font-bold mt-4">Estimador rápido</h1>
+<p class="text-sm text-slate-600 mt-2">Obtén un rango orientativo y manda tus datos por WhatsApp para cotización oficial. <strong>No es cotización ni prima garantizada</strong>; la aseguradora confirma precio, coberturas, exclusiones y aceptación.</p>
+<div class="flex gap-2 mt-6" role="tablist">
+<button class="tab px-4 py-2 rounded-xl bg-emerald-600 text-white font-semibold" data-tab="vida">Vida</button>
+
+<button class="tab px-4 py-2 rounded-xl bg-white border font-semibold" data-tab="auto">Auto</button></div>
+
+<section class="bg-amber-50 border border-amber-100 rounded-2xl p-5 mt-4 text-sm">¿Buscas Gastos Médicos Mayores? Las coberturas varían mucho por hospital, deducible, coaseguro y maternidad, por eso se cotiza personalizado por WhatsApp.</section>
+
+<section id="panel-vida" class="panel bg-white rounded-2xl p-5 mt-4 shadow-sm space-y-4">
+<p class="text-sm text-slate-600">Vida sin PPR, plazo de pagos de 10 años, suma mínima 60,000 UDI. Se puede cotizar en UDI, dólares o pesos; lo ideal es UDI. De 18 a 55 incluye pago adicional y exención por invalidez total y permanente; desde 56 esa cobertura adicional no aplica.</p>
+<label class="block text-sm font-semibold">Edad <input id="vida-edad" type="number" min="18" max="70" value="35" class="mt-1 w-full border rounded-lg p-2"></label>
+<label class="block text-sm font-semibold">Suma asegurada <select id="vida-suma" class="mt-1 w-full border rounded-lg p-2"><option value="60000">60,000 UDI</option><option value="80000">80,000 UDI</option><option value="100000" selected>100,000 UDI</option><option value="200000">200,000 UDI</option></select></label>
+</section>
+
+<section id="panel-auto" class="panel hidden bg-white rounded-2xl p-5 mt-4 shadow-sm space-y-4">
+<label class="block text-sm font-semibold">Marca, modelo y versión <input id="auto-modelo" placeholder="Ej. Nissan Versa Advance" class="mt-1 w-full border rounded-lg p-2"></label>
+<label class="block text-sm font-semibold">Año <input id="auto-anio" type="number" min="2005" max="2027" value="2022" class="mt-1 w-full border rounded-lg p-2"></label>
+<label class="block text-sm font-semibold">Valor aproximado <input id="auto-valor" type="number" min="50000" step="10000" value="300000" class="mt-1 w-full border rounded-lg p-2"></label>
+<label class="block text-sm font-semibold">Código postal <input id="auto-cp" inputmode="numeric" maxlength="5" placeholder="80000" class="mt-1 w-full border rounded-lg p-2"></label>
+<label class="block text-sm font-semibold">Cobertura <select id="auto-cobertura" class="mt-1 w-full border rounded-lg p-2"><option value="0.032" selected>Amplia</option><option value="0.018">Limitada</option><option value="0.009">Responsabilidad civil</option></select></label>
+</section>
+
+<div class="bg-white rounded-2xl p-5 mt-4 shadow-sm space-y-4">
+<label class="block text-sm font-semibold">Tu nombre <input id="nombre" class="mt-1 w-full border rounded-lg p-2" autocomplete="name"></label>
+<label class="flex gap-2 text-xs text-slate-600"><input id="consentimiento" type="checkbox"> Acepto que Carlos Uriarte me contacte por WhatsApp para cotizar y el <a class="underline" href="privacidad.html">aviso de privacidad</a>.</label>
+<div id="resultado" class="bg-emerald-50 border border-emerald-100 rounded-xl p-4 font-bold text-emerald-900">Completa los datos para ver tu rango estimado.</div>
+<button id="calcular" class="w-full bg-slate-900 text-white font-bold py-3 rounded-xl">Calcular rango estimado</button>
+<button id="whatsapp" class="w-full bg-emerald-600 text-white font-bold py-3 rounded-xl">Enviar a Carlos por WhatsApp</button>
+<p class="text-xs text-slate-500">No compartas enfermedades, diagnósticos ni datos bancarios en este formulario.</p>
+</div></main>
+<script>
+let ramo='vida', ultimo='';
+const money=n=>'$'+(Math.round(n/100)*100).toLocaleString('es-MX');
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{ramo=b.dataset.tab;document.querySelectorAll('.panel').forEach(p=>p.classList.add('hidden'));document.getElementById('panel-'+ramo).classList.remove('hidden');document.querySelectorAll('.tab').forEach(x=>x.className='tab px-4 py-2 rounded-xl bg-white border font-semibold');b.className='tab px-4 py-2 rounded-xl bg-emerald-600 text-white font-semibold';});
+function rango(base,periodo){const minimo=periodo.includes('mes')?16000/12:16000;const ajustada=Math.max(base,minimo);return `${money(Math.max(ajustada*.8,minimo))} a ${money(ajustada*1.25)} ${periodo} aprox. (prima mínima $16,000)`}
+function calcular(){
+ if(ramo==='vida'){const e=Math.min(70,Math.max(18,+document.getElementById('vida-edad').value));const puntos=[[18,24000],[25,27297],[35,35913],[45,48032],[55,66218],[65,78184],[70,86000]];let base100=puntos.at(-1)[1];for(let i=1;i<puntos.length;i++){if(e<=puntos[i][0]){const [x1,y1]=puntos[i-1],[x2,y2]=puntos[i];base100=y1+(y2-y1)*(e-x1)/(x2-x1);break;}}const suma=+document.getElementById('vida-suma').value;const factor=suma===60000?.62:suma===80000?.81:suma===200000?1.95:1;const base=base100*factor;ultimo=`Vida sin PPR, edad ${e}, suma ${suma.toLocaleString('es-MX')} UDI, plazo de pagos 10 años${e<=55?', con invalidez':', sin cobertura adicional de invalidez'}, rango ${rango(base,'al año')}`;}
+ if(ramo==='auto'){const valor=+document.getElementById('auto-valor').value,anio=+document.getElementById('auto-anio').value;let base=valor*+document.getElementById('auto-cobertura').value;if(anio<2018)base*=1.15;ultimo=`Auto ${document.getElementById('auto-modelo').value||'sin modelo'} ${anio}, CP ${document.getElementById('auto-cp').value||'sin CP'}, rango ${rango(base,'al año')}`;}
+ document.getElementById('resultado').textContent=ultimo+' No es cotización oficial.';
+}
+document.getElementById('calcular').onclick=calcular;
+document.getElementById('whatsapp').onclick=()=>{if(!document.getElementById('consentimiento').checked){alert('Acepta el aviso de privacidad para continuar.');return;}calcular();const nombre=document.getElementById('nombre').value.trim();const texto=`Hola Carlos, soy ${nombre||'un prospecto de tu página'}. Usé el estimador de Seguros en 3 Minutos: ${ultimo}. ¿Me ayudas con la cotización oficial?`;window.open('https://wa.me/5216631047950?text='+encodeURIComponent(texto),'_blank');};
+</script></body></html>
