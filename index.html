@@ -676,7 +676,7 @@
                 const list = Array.isArray(data) ? data : data.articles;
                 if (Array.isArray(list) && list.length) {
                     const today = new Date().toISOString().slice(0,10);
-                    const published = list.filter(a => !a.date || a.date <= today);
+                    const published = list; // fechas en formato '27 Dic 2026', sin filtro
                     if (published.length) { articles.length = 0; articles.push(...published); }
                 }
             } catch (e) { console.warn('Usando cápsulas locales', e); }
