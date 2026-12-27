@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": 17,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "¿Cuánta suma asegurada de vida necesitas? Calcúlala en 3 pasos",
+      "snippet": "Un millón suena a mucho, pero ¿para cuántos años de gasto de tu familia alcanza? La suma asegurada no se elige por lo que suena bonito: se calcula desde tu ingreso, tus deudas y el tiempo que quieres proteger.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "27 Dic 2026",
+      "bullets": [
+        "Paso 1: multiplica tu ingreso anual por los años que quieres darle a tu familia para reorganizarse. Como referencia inicial, muchas personas parten de entre 5 y 10 años de ingreso; el número correcto depende de la edad de tus hijos y de si tu pareja también genera ingresos.",
+        "Paso 2: suma las deudas que no quieres heredar, como hipoteca, crédito de auto o tarjetas, y gastos concretos que quieras dejar cubiertos, por ejemplo colegiaturas ya comprometidas.",
+        "Paso 3: resta lo que ya tienes: ahorros disponibles, otros seguros de vida vigentes y prestaciones que realmente se pagarían. El resultado es tu punto de partida para cotizar, no una cifra obligatoria."
+      ],
+      "target": "Personas con dependientes económicos que van a cotizar su primer seguro de vida o que tienen uno contratado hace años y nunca han revisado si la suma sigue alcanzando.",
+      "example": "Ganas $30,000 al mes, es decir $360,000 al año. Si quieres proteger 5 años de ingreso, son $1,800,000. Sumas una deuda de auto de $200,000 y restas $100,000 de ahorro disponible: tu suma de partida sería de alrededor de $1,900,000. Con esa cifra ya puedes comparar cotizaciones en igualdad de condiciones, en lugar de elegir solo por la prima más baja.",
+      "body": "<p>El error común es contratar la suma que cabe en la prima que alguien te ofreció, sin revisar qué problema resuelve. Si la suma alcanza solo para un año de gastos, tu familia tendría que reorganizar todo de inmediato; si es mucho mayor a lo que necesitas, podrías estar pagando de más cada año.</p><p>Haz la cuenta con tus números reales y llévala a tu agente: ingreso, años a proteger, deudas y lo que ya tienes. La prima final dependerá de tu edad, salud, plazo, moneda de la suma y coberturas adicionales como invalidez, según las condiciones de cada aseguradora. Ninguna suma es la correcta para todos; lo importante es que la tuya salga de una cuenta, no de una corazonada.</p>"
+    },
+    {
       "body": "<p>El error más común es contratar o revisar el seguro ya con el embarazo en curso y descubrir ahí el periodo de espera. Antes de decidir, pide a tu agente que te muestre por escrito tres datos de tu póliza o de la cotización: el periodo de espera de maternidad, el monto específico para parto y cesárea, y el plazo para dar de alta al recién nacido.</p><p>También confirma qué pasa con complicaciones del embarazo, porque su tratamiento en la póliza puede ser distinto al de la maternidad programada. Coberturas, montos, periodos de espera y exclusiones dependen de cada aseguradora y de las condiciones contratadas; ningún plan cubre todo en todos los casos, así que valida tu situación concreta con tu agente antes de contratar o de planear fechas.</p>",
       "bullets": [
         "Periodo de espera: en muchos planes de GMM, la maternidad requiere una antigüedad mínima e ininterrumpida en la póliza antes del nacimiento. El plazo exacto depende de cada aseguradora y de las condiciones contratadas.",
