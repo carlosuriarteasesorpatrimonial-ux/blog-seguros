@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  command = "echo 'Static site, no build'"
+
+[[redirects]]
+  from = "/blog_de_seguros_en_3_minutos.html"
+  to = "/"
+  status = 301
+  force = true
