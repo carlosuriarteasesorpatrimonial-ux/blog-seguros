@@ -11,17 +11,19 @@
 <section class="bg-amber-50 border border-amber-100 rounded-2xl p-5 mt-4 text-sm">¿Buscas Gastos Médicos Mayores? Las coberturas varían mucho por hospital, deducible, coaseguro y maternidad, por eso se cotiza personalizado por WhatsApp.</section>
 
 <section id="panel-vida" class="panel bg-white rounded-2xl p-5 mt-4 shadow-sm space-y-4">
-<p class="text-sm text-slate-600">Vida sin PPR, plazo de pagos de 10 años, suma mínima ≈ $540,000. Se puede cotizar en UDI, dólares o pesos; lo ideal es UDI. De 18 a 55 incluye pago adicional y exención por invalidez total y permanente; desde 56 esa cobertura adicional no aplica.</p>
+<p class="text-sm text-slate-600">Seguro de Vida VPL, plazo de pagos de 10 años. Mueve la barra para elegir cuánto quieres recuperar a los 60 años. De 18 a 55 incluye pago adicional y exención por invalidez total y permanente; desde 56 esa cobertura adicional no aplica.</p>
 <label class="block text-sm font-semibold">Edad <input id="vida-edad" type="number" min="18" max="70" value="35" class="mt-1 w-full border rounded-lg p-2"></label>
-<label class="block text-sm font-semibold">Suma asegurada <select id="vida-suma" class="mt-1 w-full border rounded-lg p-2"><option value="60000">≈ $540,000</option><option value="80000">≈ $720,000</option><option value="100000" selected>≈ $900,000</option><option value="200000">≈ $1,800,000</option></select></label>
+<label class="block text-sm font-semibold">Valor de rescate recuperable a los 60 años: <span id="vida-rescate-valor" class="text-emerald-700">$1,000,000</span><input id="vida-rescate" type="range" min="500000" max="3000000" step="50000" value="1000000" class="mt-2 w-full accent-emerald-600"><span class="flex justify-between text-xs text-slate-500"><span>$500,000</span><span>$3,000,000</span></span></label>
 </section>
 
 <section id="panel-auto" class="panel hidden bg-white rounded-2xl p-5 mt-4 shadow-sm space-y-4">
+<p class="text-sm text-slate-600">El seguro de auto se cotiza personalizado por WhatsApp, porque el precio depende del vehículo, código postal, cobertura y conductor principal.</p>
 <label class="block text-sm font-semibold">Marca, modelo y versión <input id="auto-modelo" placeholder="Ej. Nissan Versa Advance" class="mt-1 w-full border rounded-lg p-2"></label>
 <label class="block text-sm font-semibold">Año <input id="auto-anio" type="number" min="2005" max="2027" value="2022" class="mt-1 w-full border rounded-lg p-2"></label>
-<label class="block text-sm font-semibold">Valor aproximado <input id="auto-valor" type="number" min="50000" step="10000" value="300000" class="mt-1 w-full border rounded-lg p-2"></label>
 <label class="block text-sm font-semibold">Código postal <input id="auto-cp" inputmode="numeric" maxlength="5" placeholder="80000" class="mt-1 w-full border rounded-lg p-2"></label>
-<label class="block text-sm font-semibold">Cobertura <select id="auto-cobertura" class="mt-1 w-full border rounded-lg p-2"><option value="0.032" selected>Amplia</option><option value="0.018">Limitada</option><option value="0.009">Responsabilidad civil</option></select></label>
+<label class="block text-sm font-semibold">Cobertura <select id="auto-cobertura" class="mt-1 w-full border rounded-lg p-2"><option selected>Amplia</option><option>Limitada</option><option>Responsabilidad civil</option></select></label>
+<label class="block text-sm font-semibold">Edad del conductor principal <input id="auto-edad" type="number" min="18" max="99" placeholder="Ej. 35" class="mt-1 w-full border rounded-lg p-2"></label>
+<label class="block text-sm font-semibold">Sexo del conductor principal <select id="auto-sexo" class="mt-1 w-full border rounded-lg p-2"><option value="">Selecciona</option><option>Hombre</option><option>Mujer</option></select></label>
 </section>
 
 <div class="bg-white rounded-2xl p-5 mt-4 shadow-sm space-y-4">
@@ -36,12 +38,13 @@
 let ramo='vida', ultimo='';
 const money=n=>'$'+(Math.round(n/100)*100).toLocaleString('es-MX');
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{ramo=b.dataset.tab;document.querySelectorAll('.panel').forEach(p=>p.classList.add('hidden'));document.getElementById('panel-'+ramo).classList.remove('hidden');document.querySelectorAll('.tab').forEach(x=>x.className='tab px-4 py-2 rounded-xl bg-white border font-semibold');b.className='tab px-4 py-2 rounded-xl bg-emerald-600 text-white font-semibold';});
-function rango(base,periodo){const minimo=periodo.includes('mes')?16000/12:16000;const ajustada=Math.max(base,minimo);return `${money(Math.max(ajustada*.8,minimo))} a ${money(ajustada*1.25)} ${periodo} aprox. (prima mínima $16,000)`}
+function rango(base,periodo){const minimo=periodo.includes('mes')?16000/12:16000;const ajustada=Math.max(base,minimo);return `${money(Math.max(ajustada*.8,minimo))} a ${money(ajustada*1.25)} ${periodo} aprox.`}
 function calcular(){
- if(ramo==='vida'){const e=Math.min(70,Math.max(18,+document.getElementById('vida-edad').value));const puntos=[[18,24000],[25,27297],[35,35913],[45,48032],[55,66218],[65,78184],[70,86000]];let base100=puntos.at(-1)[1];for(let i=1;i<puntos.length;i++){if(e<=puntos[i][0]){const [x1,y1]=puntos[i-1],[x2,y2]=puntos[i];base100=y1+(y2-y1)*(e-x1)/(x2-x1);break;}}const suma=+document.getElementById('vida-suma').value;const factor=suma===60000?.62:suma===80000?.81:suma===200000?1.95:1;const base=base100*factor;ultimo=`Vida sin PPR, edad ${e}, suma aprox. $${Math.round(suma*9).toLocaleString('es-MX')}, plazo de pagos 10 años${e<=55?', con invalidez':', sin cobertura adicional de invalidez'}, rango ${rango(base,'al año')}`;}
- if(ramo==='auto'){const valor=+document.getElementById('auto-valor').value,anio=+document.getElementById('auto-anio').value;let base=valor*+document.getElementById('auto-cobertura').value;if(anio<2018)base*=1.15;ultimo=`Auto ${document.getElementById('auto-modelo').value||'sin modelo'} ${anio}, CP ${document.getElementById('auto-cp').value||'sin CP'}, rango ${rango(base,'al año')}`;}
+ if(ramo==='vida'){const e=Math.min(70,Math.max(18,+document.getElementById('vida-edad').value));const rescate=+document.getElementById('vida-rescate').value;const puntos=[[18,24000],[25,27297],[35,35913],[45,48032],[55,66218],[65,78184],[70,86000]];let base100=puntos.at(-1)[1];for(let i=1;i<puntos.length;i++){if(e<=puntos[i][0]){const [x1,y1]=puntos[i-1],[x2,y2]=puntos[i];base100=y1+(y2-y1)*(e-x1)/(x2-x1);break;}}const anios=Math.max(0,60-e);const sumaUDI=rescate/(0.53*9*Math.pow(1.045,anios));const factor=Math.max(.62,sumaUDI/100000);const base=base100*factor;ultimo=`Vida VPL, edad ${e}, rescate recuperable a los 60 años ${money(rescate)}, plazo de pagos 10 años${e<=55?', con invalidez':', sin cobertura adicional de invalidez'}, rango ${rango(base,'al año')}`;}
+ if(ramo==='auto'){ultimo=`Auto ${document.getElementById('auto-modelo').value||'sin modelo'} ${document.getElementById('auto-anio').value}, CP ${document.getElementById('auto-cp').value||'sin CP'}, cobertura ${document.getElementById('auto-cobertura').value}, conductor principal ${document.getElementById('auto-edad').value||'sin edad'} años, ${document.getElementById('auto-sexo').value||'sin sexo'}. Cotización personalizada por WhatsApp`;}
  document.getElementById('resultado').textContent=ultimo+' No es cotización oficial.';
 }
+document.getElementById('vida-rescate').oninput=e=>document.getElementById('vida-rescate-valor').textContent=money(+e.target.value);
 document.getElementById('calcular').onclick=calcular;
 document.getElementById('whatsapp').onclick=()=>{if(!document.getElementById('consentimiento').checked){alert('Acepta el aviso de privacidad para continuar.');return;}calcular();const nombre=document.getElementById('nombre').value.trim();const texto=`Hola Carlos, soy ${nombre||'un prospecto de tu página'}. Usé el estimador de Seguros en 3 Minutos: ${ultimo}. ¿Me ayudas con la cotización oficial?`;window.open('https://wa.me/5216631047950?text='+encodeURIComponent(texto),'_blank');};
 </script></body></html>
