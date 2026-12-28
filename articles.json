@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": 18,
+      "category": "ppr",
+      "categoryLabel": "Retiro y PPR",
+      "title": "Antes del 31 de diciembre: ¿todavía alcanzas a deducir tu PPR este año?",
+      "snippet": "Quedan días para cerrar el año: si ya tienes un Plan Personal de Retiro, una aportación extra registrada antes del 31 de diciembre puede contar para tu declaración anual. Revisa tu espacio deducible antes de aportar, no después.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "28 Dic 2026",
+      "bullets": [
+        "Bajo el Art. 151, fracción V, de la Ley del ISR puedes deducir aportaciones a tu PPR hasta el 10% de tus ingresos acumulables del año, sin pasar de 5 UMA anuales; aplica el menor de los dos límites.",
+        "La aportación tiene que quedar registrada dentro del mismo año que vas a declarar: lo que se registre en enero ya cuenta para el año siguiente. No esperes al 31 por la noche; confirma con tu aseguradora o administradora la hora de corte de fin de año.",
+        "Confirma que tu plan sea deducible bajo el Art. 151 y pide tu constancia de aportaciones; el Art. 185 es un esquema distinto, con reglas y efectos diferentes al retirar."
+      ],
+      "target": "Profesionistas e independientes que ya tienen un PPR, recibieron aguinaldo o bono, y presentan declaración anual.",
+      "example": "Ganas $600,000 al año: tu tope del 10% es $60,000. Si en el año aportaste $36,000, todavía tienes $24,000 de espacio. Una aportación extra de ese monto registrada antes del 31 de diciembre podría deducirse en tu declaración anual; el efecto en tu ISR depende de tu tasa y de tu situación fiscal, no es una devolución garantizada.",
+      "body": "<p>El cierre de año es el momento de revisar números, no de aportar a ciegas: suma lo que ya aportaste, compáralo con tu tope del 10% y verifica que la aportación extra no rebase tu espacio deducible, porque el excedente no genera el mismo beneficio.</p><p>Recuerda también el compromiso: el dinero del PPR está pensado para tus 65 años, o antes en caso de invalidez o incapacidad para trabajar. Si retiras antes sin cumplir los requisitos, el retiro se considera ingreso acumulable. Valida tu caso con tu contador antes de aportar.</p>"
+    },
+    {
+      "id": 19,
+      "category": "patrimonial",
+      "categoryLabel": "Autos y Daños",
+      "title": "Valor factura o valor comercial: la diferencia se nota cuando te roban el auto",
+      "snippet": "Dos pólizas con la misma prima pueden pagar muy distinto en robo total o pérdida total. La clave está en cómo valúan tu auto: a valor factura o a valor comercial al momento del siniestro.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "28 Dic 2026",
+      "bullets": [
+        "Valor factura: la indemnización se calcula sobre el precio de factura del auto, según las condiciones y el periodo que marque tu póliza; suele ofrecerse en autos nuevos durante los primeros años.",
+        "Valor comercial: se paga el valor de mercado del auto al momento del siniestro, que baja con el uso y los años; por eso la suma asegurada no es fija aunque tu prima sí lo parezca.",
+        "En ambos casos se resta el deducible de robo o pérdida total que diga tu póliza, y puede aplicar sobre la suma asegurada: revisa ese porcentaje antes de renovar, no cuando ya pasó el siniestro."
+      ],
+      "target": "Dueños de auto nuevo o seminuevo que van a contratar o renovar su seguro y comparan cotizaciones solo por el precio de la prima.",
+      "example": "Ejemplo ilustrativo: tu auto costó $400,000 de factura y hoy su valor comercial es de $320,000. En un robo total, con valor comercial la base de cálculo sería cercana a esos $320,000 y de ahí se resta el deducible de tu póliza; con valor factura vigente, la base sería el precio de factura. Esa diferencia de $80,000 en la base es lo que no se ve cuando solo comparas la prima.",
+      "body": "<p>Al cotizar, pide que te digan por escrito tres cosas: cómo se valúa tu auto en robo total y pérdida total, durante cuánto tiempo aplica el valor factura si te lo ofrecen, y qué deducible se resta y sobre qué monto se calcula. Con eso comparas coberturas equivalentes, no solo precios.</p><p>Las condiciones varían por aseguradora y por plan, y algunas coberturas de valor factura tienen requisitos de antigüedad o de contratación desde nuevo. Revisa las condiciones generales de tu póliza y confirma tu caso con tu agente antes de renovar.</p>"
+    },
+    {
       "id": 17,
       "category": "vida",
       "categoryLabel": "Vida y Ahorro",
