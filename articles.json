@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": 20,
+      "category": "vida",
+      "categoryLabel": "Vida y Ahorro",
+      "title": "Seguro de vida temporal o vitalicio: la diferencia es el plazo, no solo el precio",
+      "snippet": "Un seguro temporal te protege por un plazo definido; uno vitalicio, de por vida. Elegir mal no se nota al contratar: se nota cuando vence el plazo y tu familia todavía depende de tu ingreso.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "29 Dic 2026",
+      "bullets": [
+        "Temporal: cobertura por un plazo pactado (por ejemplo 10, 20 años o hasta cierta edad). Suele permitir una suma asegurada alta con prima más accesible, pero al vencer el plazo la protección termina si no se renueva o convierte según las condiciones de la póliza.",
+        "Vitalicio o permanente: la cobertura no vence mientras la póliza se mantenga vigente y pagada; la prima suele ser mayor porque el compromiso de la aseguradora es de por vida, no por un plazo.",
+        "La pregunta clave no es cuál es 'mejor', sino cuánto tiempo depende tu familia de tu ingreso: hipoteca, hijos pequeños y deudas tienen fecha; la protección debería cubrir al menos ese periodo."
+      ],
+      "target": "Padres y madres con hijos pequeños, crédito hipotecario o dependientes económicos que comparan seguros de vida solo por la prima mensual.",
+      "example": "Ejemplo ilustrativo: tienes 35 años, una hipoteca a 20 años y un hijo de 5. Un temporal a 20 años cubriría justo el periodo en que la deuda y la dependencia son mayores. Si el plazo venciera a los 45, con la hipoteca todavía viva y tu hijo aún menor, renovar a esa edad costaría más y dependería de tu estado de salud y de las condiciones de renovación.",
+      "body": "<p>Antes de contratar, pide por escrito tres datos: hasta qué edad o fecha exacta te protege la póliza, si la prima se mantiene nivelada o cambia con la edad, y qué opciones tienes al vencer el plazo (renovación o conversión, si tu plan las contempla).</p><p>Hay necesidades temporales y necesidades permanentes, y a veces la respuesta es combinar ambos tipos. Coberturas, plazos, renovaciones y exclusiones dependen de cada aseguradora y de las condiciones contratadas; valida tu caso concreto con tu agente antes de firmar.</p>"
+    },
+    {
+      "id": 21,
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "title": "Cambiar de aseguradora en tu GMM: no canceles antes de tener la aceptación por escrito",
+      "snippet": "Una prima más barata no sirve si al cambiar pierdes la antigüedad que ya acumulaste. El orden importa: primero la aceptación de la nueva aseguradora, después la cancelación de la anterior.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "29 Dic 2026",
+      "bullets": [
+        "No canceles tu póliza actual hasta tener la aceptación de la nueva por escrito: si la nueva aseguradora no te acepta o te acepta con exclusiones, quedarte sin cobertura es el peor escenario.",
+        "Pregunta si la nueva aseguradora reconoce tu antigüedad acumulada y para qué aplica ese reconocimiento; no des por hecho que todos los periodos de espera se respetan igual, porque depende de cada aseguradora y de las condiciones que te ofrezcan.",
+        "Declara tu historial de salud completo y con honestidad en la solicitud: una enfermedad preexistente no declarada puede convertirse en el motivo de rechazo de un siniestro justo cuando más necesitas la póliza."
+      ],
+      "target": "Personas con GMM vigente que recibieron una cotización más barata de otra aseguradora y piensan cambiar en la renovación de enero.",
+      "example": "Ejemplo ilustrativo: llevas 3 años con tu GMM actual y otra aseguradora te ofrece una prima menor. Si cancelas primero y la nueva póliza arranca con periodos de espera nuevos para ciertos padecimientos, un gasto médico en los primeros meses podría no estar cubierto aunque con tu póliza anterior sí lo hubiera estado. La diferencia de prima se ahorra una vez; la antigüedad perdida se resiente en cada siniestro.",
+      "body": "<p>Al comparar, pide por escrito: si se reconoce tu antigüedad y en qué coberturas, qué periodos de espera aplicarían desde cero, y si alguna condición de salud quedaría excluida o con un plazo especial. Compara también deducible, coaseguro y red de hospitales, no solo la prima.</p><p>El reconocimiento de antigüedad y el tratamiento de preexistencias dependen de cada aseguradora y de las condiciones contratadas; no es automático. Valida tu situación concreta con tu agente antes de cancelar o cambiar tu póliza.</p>"
+    },
+    {
       "id": 18,
       "category": "ppr",
       "categoryLabel": "Retiro y PPR",
