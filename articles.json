@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": 26,
+      "category": "ppr",
+      "categoryLabel": "Retiro y PPR",
+      "title": "Enero es mejor mes que diciembre para tu PPR: la aportación mensual gana",
+      "snippet": "Cada diciembre hay quien corre a aportar a su PPR para deducir. Empezar en enero con una aportación mensual logra el mismo beneficio fiscal sin el desembolso de golpe ni la prisa de fin de año.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "1 Ene 2027",
+      "bullets": [
+        "Bajo el Art. 151, fracción V, de la Ley del ISR puedes deducir tus aportaciones a un PPR hasta el 10% de tus ingresos acumulables del año, sin pasar de 5 UMA anuales; aplica el menor de los dos límites. Ese tope es anual: no importa si aportas en enero o en diciembre, cuenta el total registrado dentro del año.",
+        "Aportar mes con mes reparte el esfuerzo: en vez de buscar una cantidad fuerte en diciembre, programas una aportación mensual que sí cabe en tu presupuesto y llegas al cierre del año con el monto ya acumulado.",
+        "Confirma que tu plan sea deducible bajo el Art. 151 y conserva tu constancia de aportaciones: es el comprobante que respalda la deducción en tu declaración anual."
+      ],
+      "target": "Profesionistas e independientes que cada diciembre se acuerdan del PPR y aportan de golpe, o que quieren empezar este año sin descapitalizarse.",
+      "example": "Ejemplo ilustrativo: si tu meta es aportar $36,000 en el año a tu PPR, en diciembre tendrías que desembolsar los $36,000 de una vez, justo en el mes de más gastos. Empezando en enero, son $3,000 al mes y al 31 de diciembre ya acumulaste el mismo total, con el mismo espacio deducible si está dentro de tu límite del 10% de ingresos o 5 UMA anuales.",
+      "body": "<p>El beneficio fiscal no premia la prisa de diciembre: premia el total aportado y registrado dentro del año, dentro de tu límite. La aportación mensual además convierte el retiro en hábito, no en emergencia de fin de año.</p><p>Recuerda el compromiso: el dinero del PPR está pensado para tus 65 años, o antes en caso de invalidez o incapacidad para trabajar; si retiras antes sin cumplir los requisitos, el retiro se considera ingreso acumulable. El efecto en tu ISR depende de tu tasa y de tu situación fiscal, no es una devolución garantizada. Valida tu caso con tu contador y con tu agente antes de aportar.</p>"
+    },
+    {
+      "id": 27,
+      "category": "patrimonial",
+      "categoryLabel": "Autos y Daños",
+      "title": "El deducible de tu auto no es un porcentaje del daño: así se calcula",
+      "snippet": "Muchos creen que si la reparación cuesta $20,000, pagan el 5% de eso. En daños materiales y robo total, el deducible suele calcularse sobre la suma asegurada de tu auto, y la diferencia sorprende en el taller.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "1 Ene 2027",
+      "bullets": [
+        "En la mayoría de las pólizas de auto, el deducible de daños materiales y de robo total es un porcentaje de la suma asegurada (el valor asegurado de tu auto), no un porcentaje de lo que cueste la reparación.",
+        "Eso significa que en un golpe leve, la reparación puede costar menos que tu deducible: en ese caso, pagar el arreglo por tu cuenta puede salir igual o más barato que usar la póliza.",
+        "Al cotizar, un deducible más bajo sube la prima y uno más alto la baja. La pregunta es cuánto podrías pagar de tu bolsillo en un siniestro sin desbalancear tus finanzas."
+      ],
+      "target": "Dueños de auto que comparan cotizaciones por la prima y creen que el deducible es un porcentaje del costo de la reparación.",
+      "example": "Ejemplo ilustrativo: tu auto está asegurado en $300,000 y tu deducible de daños materiales es del 5%. Tu deducible no es el 5% de la reparación: son $15,000. Si un golpe se repara con $12,000, usar la póliza no te conviene, porque el deducible supera el costo del arreglo. Si el daño es de $80,000, tú pones los primeros $15,000 y la aseguradora cubre el resto según las condiciones de tu póliza.",
+      "body": "<p>Antes de renovar, pide por escrito tres datos: el porcentaje de deducible en daños materiales, el de robo total y sobre qué monto se calcula cada uno. Con eso sabes tu exposición real en pesos, no solo el porcentaje que suena pequeño.</p><p>Porcentajes, bases de cálculo y condiciones varían por aseguradora y plan, y algunas coberturas pueden tener deducibles distintos o eliminarse en ciertos supuestos. Revisa las condiciones generales de tu póliza y confirma tu caso con tu agente antes de contratar o renovar.</p>"
+    },
+    {
       "id": 24,
       "category": "vida",
       "categoryLabel": "Seguro de Vida",
