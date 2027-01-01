@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": 24,
+      "category": "vida",
+      "categoryLabel": "Seguro de Vida",
+      "title": "Prima nivelada o prima creciente: la barata de hoy puede salir cara mañana",
+      "snippet": "Dos seguros de vida con la misma suma asegurada pueden cobrar muy distinto con los años. La diferencia está en cómo se mueve la prima, no solo en cuánto pagas el primer año.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "31 Dic 2026",
+      "bullets": [
+        "Con prima nivelada, pagas una cantidad pactada que se mantiene durante el plazo contratado: suele empezar más alta, pero te da certeza de cuánto pagarás cada año.",
+        "Con prima creciente o renovable por edad, empiezas pagando menos, pero la prima sube conforme cumples años, porque el riesgo que cubre la aseguradora también aumenta.",
+        "Al comparar, no veas solo la primera prima: pide cuánto pagarías en total durante todo el plazo que necesitas la protección, por ejemplo hasta que tus hijos sean independientes o termines de pagar tu casa."
+      ],
+      "target": "Personas que comparan seguros de vida temporales y solo están viendo la prima del primer año.",
+      "example": "Ejemplo ilustrativo: a los 35 años, una opción con prima creciente puede verse mucho más barata que una nivelada con la misma suma asegurada. Pero si necesitas la protección durante 20 años, la creciente irá subiendo con tu edad y el total pagado puede acercarse o superar al de la nivelada. La pregunta correcta no es cuánto cuesta hoy, sino cuánto costará mantenerla todo el tiempo que la necesitas.",
+      "body": "<p>La prima creciente no es mala en sí: puede convenir si tu necesidad de protección es corta o si hoy tu presupuesto es muy justo y planeas ajustar después. La nivelada conviene más cuando quieres asegurar el costo por muchos años.</p><p>Las condiciones, plazos y forma de ajuste de la prima varían por aseguradora y plan. Antes de contratar, pide la tabla de primas año por año y confirma tu caso con tu agente.</p>"
+    },
+    {
+      "id": 25,
+      "category": "gmm",
+      "categoryLabel": "Gastos Médicos",
+      "title": "Tu GMM no cubre igual en todos los hospitales: revisa tu red y tu nivel",
+      "snippet": "Tener gastos médicos mayores no significa que cualquier hospital te cueste lo mismo. La red y el nivel hospitalario de tu póliza pueden cambiar lo que pagas de tu bolsillo.",
+      "readTime": "⏱️ 2 min de lectura",
+      "date": "31 Dic 2026",
+      "bullets": [
+        "Cada póliza trabaja con una red de hospitales y un nivel o tabulador: dentro de tu red y nivel, la aseguradora paga según lo contratado; fuera de ellos, puede aplicar una penalización o reconocer solo una parte del gasto.",
+        "El hospital más caro de tu ciudad no siempre está en el nivel que contrataste. Si te atiendes ahí, la diferencia entre lo que cobra el hospital y lo que reconoce tu póliza puede salir de tu bolsillo, además del deducible y el coaseguro.",
+        "Antes de una emergencia, ubica qué hospitales cercanos sí están en tu red y nivel, y guarda ese dato junto con tu póliza: en urgencias no hay tiempo de comparar."
+      ],
+      "target": "Personas con GMM que asumen que pueden atenderse en cualquier hospital pagando solo su deducible y coaseguro.",
+      "example": "Ejemplo ilustrativo: dos personas con la misma suma asegurada se operan de lo mismo. Una va a un hospital dentro de su red y nivel; la otra, a uno fuera de su nivel. Aunque ambas tengan GMM, la segunda puede terminar pagando una diferencia importante porque su póliza reconoce los gastos con un tabulador menor al que cobra ese hospital.",
+      "body": "<p>Al cotizar o renovar, pregunta en qué hospitales de tu ciudad te atenderías sin penalización y si ese nivel te alcanza para los hospitales que realmente usarías. A veces subir de nivel cuesta menos que pagar una diferencia en una sola hospitalización.</p><p>Redes, niveles, tabuladores y penalizaciones varían por aseguradora y plan, y pueden actualizarse. Confirma tu red vigente y tu caso con tu agente antes de atenderte.</p>"
+    },
+    {
       "id": 20,
       "category": "vida",
       "categoryLabel": "Vida y Ahorro",
